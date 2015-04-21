@@ -7,11 +7,8 @@ Welcome to the **EmergencyCall**(beta) wiki!
 3.  Szczegółowy opis aplikacji - kamienie milowe 
 
   a) Stworzenie graficznego interfejsu użytkownika 
-
   b) Odczyt oraz weryfikacja danych z akcelerometr
-
   c) Odczyt danych z odbiornika GPS
-
   d) Wysłanie krótkiej wiadomości tekstowej, bądź wiadomości e-mail do osoby bliskiej lub służb ratowniczych
  
 **1. Informacje wstępne**
