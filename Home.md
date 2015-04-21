@@ -1,9 +1,10 @@
 Welcome to the EmergencyCall(beta) wiki!
 
-Spis treści:
-1.  Informacje wstępne
-2.  Cele projektu
-3.  Szczegółowy opis aplikacji - kamienie milowe 
+**Spis treści:**
+
+1.  Informacje wstępne</br>
+2.  Cele projektu</n>
+3.  Szczegółowy opis aplikacji - kamienie milowe </br>
   a) Stworzenie graficznego interfejsu użytkownika 
   b) Odczyt oraz weryfikacja danych z akcelerometru
   c) Odczyt danych z odbiornika GPS
