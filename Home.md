@@ -22,7 +22,7 @@ Aplikacja EmergencyCall została stworzona w ramach przedmiotu Programowanie Urz
 
 **2. Cele projektu**
 
-Celem grupy PUM-Organization jest stworzenie projektu EmergencyCall na platformę Android, która będzie przeznaczona szczególnie dla osób w podeszłym wieku oraz osób cierpiących na rożne choroby np. epilepsję. Jej zadaniem będzie emitowanie sygnału dźwiękowego oraz poinformowanie osoby bliskiej lub służb ratowniczych o wypadku (nagłej utracie równowagi), a także podanie współrzędnych geograficznych miejsca zdarzenia odczytanych z odbiornika GPS. Aplikacja EmergencyCall będzie jednorazowo uruchamiana i konfigurowana, po czym będzie przechodzić do pracy w tle, nie przeszkadzając użytkownikowi w normalnej obsłudze urządzenia.
+Celem grupy PUM-Organization jest stworzenie projektu EmergencyCall na platformę Android, który będzie przeznaczony szczególnie dla osób w podeszłym wieku oraz osób cierpiących na rożne choroby np. epilepsję. Jej zadaniem będzie emitowanie sygnału dźwiękowego, poinformowanie osoby bliskiej lub służb ratowniczych o wypadku (nagłej utracie równowagi), a także podanie współrzędnych geograficznych miejsca zdarzenia odczytanych z odbiornika GPS. Aplikacja EmergencyCall będzie jednorazowo uruchamiana i konfigurowana, po czym będzie przechodzić do pracy w tle, nie przeszkadzając użytkownikowi w normalnej obsłudze urządzenia.
 
 **3. Szczegółowy opis aplikacji - kamienie milowe**
 
@@ -36,5 +36,7 @@ W celu odczytywania danych z akcelerometru została napisana prosta aplikacja sc
 http://postimg.org/image/st2mh7wib/
 
 **c) Odczyt danych z odbiornika GPS**
+
+Dane z odbiornika GPS są cyklicznie odczytywane, tak aby odbiornik mógł szybko ustalić pozycję użytkownika (tzw. warm/hot start).
 
 **d) Wysłanie krótkiej wiadomości tekstowej, bądź wiadomości e-mail do osoby bliskiej lub służb ratowniczych**
