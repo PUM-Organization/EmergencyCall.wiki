@@ -33,7 +33,7 @@ Projekt EmergencyCall został napisany w środowisku programistycznym Android St
 **b) Odczyt oraz weryfikacja danych z akcelerometru**
 
 W celu odczytywania danych z akcelerometru została napisana prosta aplikacja sczytująca wartości ze wszystkich osi akcelerometru oraz zapisująca dane do arkusza obliczeniowego w formacie csv. Po stronie użytkownika aplikacja składała się z klawisza startu - uruchamiającego zapisywanie danych, klawisza stopu - zatrzymującego zapis i aktualnych wskazań akcelerometru na poszczególnych osiach. Aby wywołać aplikację EmergencyCall potrzeba poddać urządzenie odpowiedniemu przeciążeniu, dlatego grupa PUM-Organization przeprowadziła szereg testów symulując normalne funkcjonowanie urządzenia oraz nagły wypadek. Wyniki testów zostały zamieszczone w poniższych linkach: http://postimg.org/image/v4egq861z/
-http://postimg.org/image/st2mh7wib/
+http://postimg.org/image/st2mh7wib/  <br>
 http://screenshooter.net/102445826/bimouxb <br>
 Na osi odciętych są numery kolejnych próbek pobieranych z akcelerometr, natomiast na osi rzędnych umieszczono pierwiastek z sumy kwadratów wszystkich składowych wartości pobieranych z akcelerometru. 
 
