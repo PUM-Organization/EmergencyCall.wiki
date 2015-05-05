@@ -2,6 +2,6 @@
 
 1.  [Informacje wstępne](https://github.com/PUM-Organization/EmergencyCall/wiki)
 
-2.  [Cele projektu](https://github.com/PUM-Organization/EmergencyCall/wiki/2.-Cele-projektu)
+2.  [Cele projektu](https://github.com/PUM-Organization/EmergencyCall/wiki/Cele-projektu)
 
 3.  [Szczegółowy opis aplikacji - kamienie milowe](https://github.com/PUM-Organization/EmergencyCall/wiki/Kamienie-milowe) 
