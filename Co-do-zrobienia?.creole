@@ -7,10 +7,15 @@ Do zrobienia:
    - diagram sekwencji<br><br>
 
 2) informacje o technologiach:
+
    - freamworki
+
    - dodatkowe biblioteki
+
    - ewentualnie jakie "extra" funkcje z SDK wykorzystujemy
+
    - czy odczytujemy dane z czujników
+
 
 To co zdążyłem zanotować na poprzednich zajęciach.
    
