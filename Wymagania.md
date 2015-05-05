@@ -12,3 +12,11 @@ przypadku fałszywych alarmów, gdzie poinformowany o tym zdarzeniu użytkownik,
 **6. Praca aplikacji (serwisu) w tle, bez konieczności interakcji z użytkownikiem** - aplikacja powinna być niewidoczna dla użytkownika w codziennym użytkowaniu telefonu. Jedynymi sytuacjami, kiedy użytkownik ma kontakt z aplikacją jest zmiana ustawień oraz wykrycie upadku.
 
 **7. Automatyczne uruchomienie wraz ze startem systemu** – aplikacja powinna wymagać jak najmniejszego udziału użytkownika. Jednym z takich wymagań jest uruchomienie aplikacji w trybie niewidocznym dla użytkownika zaraz po starcie systemu.
+
+**8. Interfejs graficzny ułatwiający obsługę osobom starszym** – widoki aplikacji powinny być zaprojektowane z użyciem dużych czcionek oraz przycisków znacznej wielkości. Ponadto ważna jest intuicyjność i prostota rozwiązania.
+
+**9. Aplikacja musi działać poprawnie na urządzeniach z system operacyjnym Android 4.0 i nowszymi** – zdecydowana większość urządzeń na rynku spełnia to wymaganie. Jest ono podyktowane zmianami
+w funkcjonalności oraz API, które nastąpiły w wersji 4.0.
+
+**10. Wykrywanie upadku w czasie nie dłuższym niż 5 sekund po zdarzeniu** - algorytm powinien zapewniać odpowiedź na zdarzenie w czasie, który nie będzie groźny dla użytkownika (np. reakcja po 15 minutach może być niebezpieczna dla zdrowia i życia). Określony czas 5 sekund jest wystarczający dla wykonania niezbędnych obliczeń oraz jest pewnego rodzaju kompromisem pomiędzy responsywnością aplikacji i oszczędzaniem energii.
+
