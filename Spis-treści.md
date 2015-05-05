@@ -6,8 +6,8 @@
 
 3.  Wymagania
 
-         a)  [Wymagania ogólne](https://github.com/PUM-Organization/EmergencyCall/wiki/Wymagania-og%C3%B3lne)
+a)  [Wymagania ogólne](https://github.com/PUM-Organization/EmergencyCall/wiki/Wymagania-og%C3%B3lne)
 
-         b)  [Wymagania szczegółowe](https://github.com/PUM-Organization/EmergencyCall/wiki/Wymagania-szeg%C3%B3%C5%82owe)
+b)  [Wymagania szczegółowe](https://github.com/PUM-Organization/EmergencyCall/wiki/Wymagania-szeg%C3%B3%C5%82owe)
 
 4.  [Kamienie milowe, opis dokonań i problemów](https://github.com/PUM-Organization/EmergencyCall/wiki/Kamienie-milowe,-opis-dokona%C5%84) 
