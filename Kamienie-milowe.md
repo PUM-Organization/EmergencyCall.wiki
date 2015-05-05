@@ -4,8 +4,6 @@ a) [Stworzenie graficznego interfejsu użytkownika](https://github.com/PUM-Organ
 
 b) [Odczyt oraz weryfikacja danych z akcelerometru](https://github.com/PUM-Organization/EmergencyCall/wiki/Akcelerometr)
 
-**c) Odczyt danych z odbiornika GPS**
-
-Dane z odbiornika GPS są cyklicznie odczytywane, tak aby odbiornik mógł szybko ustalić pozycję użytkownika (tzw. warm/hot start).
+c) [Odczyt danych z odbiornika GPS](https://github.com/PUM-Organization/EmergencyCall/wiki/GPS)
 
 **d) Wysłanie krótkiej wiadomości tekstowej, bądź wiadomości e-mail do osoby bliskiej lub służb ratowniczych**
