@@ -5,9 +5,6 @@ Welcome to the **EmergencyCall**(beta) wiki!
 
 Aplikacja EmergencyCall została stworzona w ramach przedmiotu Programowanie Urządzeń Mobilnych przez studentów Elektroniki i telekomunikacji na Wojskowej Akademii Technicznej im. Jarosława Dąbrowskiego w Warszawie pod kierunkiem mgr inż. Marcina Głowackiego. Jej twórcami są Daniel Karwowski, Jarosław Kryśpiński, Kamil Małkowski i Andrzej Dziwiński. 
 
-**2. Cele projektu**
-
-Celem grupy PUM-Organization jest stworzenie projektu EmergencyCall na platformę Android, który będzie przeznaczony szczególnie dla osób w podeszłym wieku oraz osób cierpiących na rożne choroby np. epilepsję. Jej zadaniem będzie emitowanie sygnału dźwiękowego, poinformowanie osoby bliskiej lub służb ratowniczych o wypadku (nagłej utracie równowagi), a także podanie współrzędnych geograficznych miejsca zdarzenia odczytanych z odbiornika GPS. Aplikacja EmergencyCall będzie jednorazowo uruchamiana i konfigurowana, po czym będzie przechodzić do pracy w tle, nie przeszkadzając użytkownikowi w normalnej obsłudze urządzenia.
 
 **3. Szczegółowy opis aplikacji - kamienie milowe**
 
