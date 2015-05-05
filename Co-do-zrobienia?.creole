@@ -1,4 +1,4 @@
-**Do zrobienia:**<br><br>
+Do zrobienia:
 1) UML:
    - przedstawienie naszej aplikacji w postaci diagramów klas
    - diagram sekwencji<br><br>
@@ -9,5 +9,5 @@
    - ewentualnie jakie "extra" funkcje z SDK wykorzystujemy
    - czy odczytujemy dane z czujników
 
-_To co zdążyłem zanotować na poprzednich zajęciach._
+To co zdążyłem zanotować na poprzednich zajęciach.
    
