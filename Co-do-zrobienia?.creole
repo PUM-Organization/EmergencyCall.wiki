@@ -1,6 +1,9 @@
 Do zrobienia:
+
 1) UML:
+
    - przedstawienie naszej aplikacji w postaci diagramów klas
+
    - diagram sekwencji<br><br>
 
 2) informacje o technologiach:
