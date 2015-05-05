@@ -4,7 +4,7 @@
 
 2.  [Potencjalni odbiorcy](https://github.com/PUM-Organization/EmergencyCall/wiki/Potencjalni-odbiorcy)
 
-3.  Wymagania
+3.  [Wymagania](https://github.com/PUM-Organization/EmergencyCall/wiki/Wymagania)
 
 a)  [Wymagania ogólne](https://github.com/PUM-Organization/EmergencyCall/wiki/Wymagania-og%C3%B3lne)
 
