@@ -6,4 +6,4 @@ b) [Odczyt oraz weryfikacja danych z akcelerometru](https://github.com/PUM-Organ
 
 c) [Odczyt danych z odbiornika GPS](https://github.com/PUM-Organization/EmergencyCall/wiki/GPS)
 
-**d) Wysłanie krótkiej wiadomości tekstowej, bądź wiadomości e-mail do osoby bliskiej lub służb ratowniczych**
+d) [Wysyłanie informacji S.O.S.](https://github.com/PUM-Organization/EmergencyCall/wiki/Informacja-S.O.S.)
