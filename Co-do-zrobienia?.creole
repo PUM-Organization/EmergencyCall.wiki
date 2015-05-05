@@ -21,6 +21,10 @@ To co zdążyłem zanotować na poprzednich zajęciach.
 
 
 
+
+----
+
+
 A tutaj komentarz do naszego projektu:
 
 - Miganie ekranu, dźwięk, wibracje
