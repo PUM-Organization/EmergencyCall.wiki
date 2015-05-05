@@ -1,0 +1,1 @@
+Celem grupy PUM-Organization jest stworzenie projektu EmergencyCall na platformę Android, który będzie przeznaczony szczególnie dla osób w podeszłym wieku oraz osób cierpiących na rożne choroby np. epilepsję.
