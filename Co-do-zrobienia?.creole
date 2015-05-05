@@ -18,4 +18,16 @@
 
 
 To co zdążyłem zanotować na poprzednich zajęciach.
+
+
+
+A tutaj komentarz do naszego projektu:
+
+- Miganie ekranu, dźwięk, wibracje
+
+- Co w przypadku gdy poza zasięgiem GPS?
+
+- Próbkowanie akcelerometru, co z baterią / CPU? Facebook
+
+- Makiety, wiki na podstrony, diagramy use-case, algorytm działania
    
