@@ -4,7 +4,7 @@
 
    - przedstawienie naszej aplikacji w postaci diagramów klas
 
-   - diagram sekwencji<br><br>
+   - diagram sekwencji
 
 2) informacje o technologiach:
 
