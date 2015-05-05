@@ -1,1 +1,1 @@
-Taak, GUI.
+Interfejs graficzny ułatwiający obsługę osobom starszym – widoki aplikacji powinny być zaprojektowane z użyciem dużych czcionek oraz przycisków znacznej wielkości. Ponadto ważna jest intuicyjność i prostota rozwiązania.
