@@ -1,6 +1,6 @@
 Projekt EmergencyCall został napisany w środowisku programistycznym Android Studio w języku Java. 
 
-**a) Stworzenie graficznego interfejsu użytkownika**
+a) [Stworzenie graficznego interfejsu użytkownika](https://github.com/PUM-Organization/EmergencyCall/wiki/GUI)
 
 **b) Odczyt oraz weryfikacja danych z akcelerometru**
 
