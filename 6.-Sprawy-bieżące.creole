@@ -7,7 +7,7 @@ Na tym etapie grupa musi mieć działającą wersję testową aplikacji – wers
 
 * braki z poprzednich zajęć:
 
- - Brak makiet
+ + Brak makiet
 
 ---------------------------------------------------------------------------------------------------------
 1) UML:
