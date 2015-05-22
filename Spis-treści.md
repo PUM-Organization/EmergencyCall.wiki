@@ -12,17 +12,17 @@
 
 **4.**  [Kamienie milowe, opis dokonań i problemów](https://github.com/PUM-Organization/EmergencyCall/wiki/Kamienie-milowe,-opis-dokona%C5%84) 
 
-**4.1.** [Stworzenie graficznego interfejsu użytkownika](https://github.com/PUM-Organization/EmergencyCall/wiki/GUI)
+ - **4.1.** [Stworzenie graficznego interfejsu użytkownika](https://github.com/PUM-Organization/EmergencyCall/wiki/GUI)
 
-**4.2.** [Odczyt oraz weryfikacja danych z akcelerometru](https://github.com/PUM-Organization/EmergencyCall/wiki/Akcelerometr)
+ - **4.2.** [Odczyt oraz weryfikacja danych z akcelerometru](https://github.com/PUM-Organization/EmergencyCall/wiki/Akcelerometr)
 
 **4.3.** [Odczyt danych z odbiornika GPS](https://github.com/PUM-Organization/EmergencyCall/wiki/GPS)
 
 **4.4.** [Wysyłanie informacji S.O.S.](https://github.com/PUM-Organization/EmergencyCall/wiki/Informacja-S.O.S.)
 
-**4.5.** [struktura aplikacji](https://github.com/PUM-Organization/EmergencyCall/wiki/4.5-Struktura-aplikacji)
+- **4.5.** [struktura aplikacji](https://github.com/PUM-Organization/EmergencyCall/wiki/4.5-Struktura-aplikacji)
 
-**4.5.1.** [UML](https://github.com/PUM-Organization/EmergencyCall/wiki/UML)
+ + **4.5.1.** [UML](https://github.com/PUM-Organization/EmergencyCall/wiki/UML)
 
 **4.5.2.** [Use Case](https://github.com/PUM-Organization/EmergencyCall/wiki/Use-Case)
 
