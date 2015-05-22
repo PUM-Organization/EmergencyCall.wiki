@@ -1,5 +1,10 @@
 **Do zrobienia:**
 
+
+4. Wersja testowa
+
+Na tym etapie grupa musi mieć działającą wersję testową aplikacji – wersja cały czas rozwijana, która może posiadać liczne błędy i nie mieć pełnej funkcjonalności. Należy cały czas pamiętać o uaktualnianiu repozytorium.
+---------------------------------------------------------------------------------------------------------
 1) UML:
 
    - przedstawienie naszej aplikacji w postaci diagramów klas
