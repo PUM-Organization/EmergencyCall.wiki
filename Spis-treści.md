@@ -24,7 +24,7 @@
 
  + **4.5.1.** [UML](https://github.com/PUM-Organization/EmergencyCall/wiki/4.5.1.-UML)
 
- + **4.5.2.** [https://github.com/PUM-Organization/EmergencyCall/wiki/4.5.2.-Use-Case)
+ + **4.5.2.** (Use Case)[https://github.com/PUM-Organization/EmergencyCall/wiki/4.5.2.-Use-Case)
 
  + **4.5.3.** [Użyte frameworki i biblioteki](https://github.com/PUM-Organization/EmergencyCall/wiki/4.5.3.-U%C5%BCyte-frameworki-i-biblioteki)
 
