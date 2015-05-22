@@ -1,6 +1,6 @@
 **Spis treści:**
 
-**1.**  [Informacje wstępne](https://github.com/PUM-Organization/EmergencyCall/wiki)
+**1.**  [Informacje wstępne](hhttps://github.com/PUM-Organization/EmergencyCall/wiki/1.-Informacje-wst%C4%99pne)
 
 **2.**  [Potencjalni odbiorcy](https://github.com/PUM-Organization/EmergencyCall/wiki/Potencjalni-odbiorcy)
 
