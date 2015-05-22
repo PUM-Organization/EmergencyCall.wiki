@@ -22,11 +22,11 @@
 
 - **4.5.** [struktura aplikacji](https://github.com/PUM-Organization/EmergencyCall/wiki/4.5-Struktura-aplikacji)
 
- + **4.5.1.** [UML](https://github.com/PUM-Organization/EmergencyCall/wiki/4.5.1.-UML)
++ **4.5.1.** [UML](https://github.com/PUM-Organization/EmergencyCall/wiki/4.5.1.-UML)
 
- + **4.5.2.** [Use Case](https://github.com/PUM-Organization/EmergencyCall/wiki/4.5.2.-Use-Case)
++ **4.5.2.** [Use Case](https://github.com/PUM-Organization/EmergencyCall/wiki/4.5.2.-Use-Case)
 
- + **4.5.3.** [Użyte frameworki i biblioteki](https://github.com/PUM-Organization/EmergencyCall/wiki/4.5.3.-U%C5%BCyte-frameworki-i-biblioteki)
++ **4.5.3** [Użyte frameworki i biblioteki](https://github.com/PUM-Organization/EmergencyCall/wiki/4.5.3.-U%C5%BCyte-frameworki-i-biblioteki)
 
 **5.** [Podobne aplikacje](https://github.com/PUM-Organization/EmergencyCall/wiki/5.-Podobne-aplikacje)
 
