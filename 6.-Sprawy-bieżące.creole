@@ -4,6 +4,11 @@
 4. Wersja testowa
 
 Na tym etapie grupa musi mieć działającą wersję testową aplikacji – wersja cały czas rozwijana, która może posiadać liczne błędy i nie mieć pełnej funkcjonalności. Należy cały czas pamiętać o uaktualnianiu repozytorium.
+
+* braki z poprzednich zajęć:
+
+ - Brak makiet
+
 ---------------------------------------------------------------------------------------------------------
 1) UML:
 
