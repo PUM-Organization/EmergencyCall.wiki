@@ -29,3 +29,5 @@
 **4.5.3** [Użyte frameworki i biblioteki](https://github.com/PUM-Organization/EmergencyCall/wiki/U%C5%BCyte-frameworki-i-biblioteki)
 
 **5.** [Podobne aplikacje](https://github.com/PUM-Organization/EmergencyCall/wiki/5.-Podobne-aplikacje)
+
+**6.** [Sprawy bieżące](https://github.com/PUM-Organization/EmergencyCall/wiki/8.-Sprawy-bierz%C4%85ce/_edit)
