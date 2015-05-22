@@ -30,4 +30,4 @@
 
 **5.** [Podobne aplikacje](https://github.com/PUM-Organization/EmergencyCall/wiki/5.-Podobne-aplikacje)
 
-**6.** [Sprawy bieżące](https://github.com/PUM-Organization/EmergencyCall/wiki/8.-Sprawy-bierz%C4%85ce/_edit)
+**6.** [Sprawy bieżące]https://github.com/PUM-Organization/EmergencyCall/wiki/6.-Sprawy-bie%C5%BC%C4%85ce)
